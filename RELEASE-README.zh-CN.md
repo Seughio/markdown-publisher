@@ -28,7 +28,7 @@ Codex 项目级 Skill 可用 `python install/manage_skill.py install --host code
 
 ## 验证范围
 
-已在 Windows 11、Python 3.12、Pandoc 3.9.0.2、Typst 0.14.2 和 Poppler 25.02.0 测试，也验证了 Pandoc 3.8 与 verifier 行为。Linux、macOS 和其他 Agent 宿主尚未完成本版实测。
+GitHub Actions 已在 Windows 与 Ubuntu、Python 3.11/3.12 上完成源码测试、wheel 构建、隔离离线安装和十布局转换，运行 Pandoc 3.8、Typst 0.14.2 与 Poppler。Windows 11 本机另测 Pandoc 3.9.0.2。macOS 尚未验证；其他 Agent 宿主尚未完成实际调用测试。
 
 使用可信文稿、本地资源和可信工具。本地文稿可引用当前账户有权读取的文件。本工具用于本地出版，不是处理任意外部上传内容的在线服务。[安全说明](SECURITY.md)
 

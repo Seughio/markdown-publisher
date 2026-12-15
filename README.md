@@ -116,7 +116,7 @@ Resume at `$dir = "samples/source"` in [Quick start](#quick-start). To add the o
 Pandoc parses the manuscript. Profile-specific Lua filters prepare the content for the Typst templates. Typst writes a temporary PDF. The engine uses pypdf and Poppler to check text bounds, embedded fonts, Unicode maps and links before it atomically replaces the target. The result includes a page count and SHA-256 digest. [Architecture](docs/architecture.md)
 
 - **Reproducibility** · Keep the input, resources, fonts and tool versions fixed. Font fallback and pagination can vary between machines. Review wide tables, long equations and dense figures in the final PDF.
-- **Tested environment** · Windows 11, Pandoc 3.8 and 3.9.0.2, Typst 0.14.2, Poppler 25.02.0 and Codex CLI 0.177.4. Linux and macOS still await full validation. Claude Code, Gemini CLI and WorkBuddy have setup guidance only. [Known limits](docs/known-limits.md)
+- **Tested environment** · Hosted Windows and Ubuntu CI with Python 3.11/3.12, Pandoc 3.8, Typst 0.14.2 and Poppler. Windows 11 was also tested locally with Pandoc 3.8/3.9.0.2, Poppler 25.02.0 and Codex CLI 0.177.4. macOS remains unvalidated. Claude Code, Gemini CLI and WorkBuddy have setup guidance only. [Known limits](docs/known-limits.md)
 - **Inputs** · Use trusted manuscripts and local resources. Supply any required bibliography and CSL files. [Security policy](SECURITY.md)
 
 ## Project and license

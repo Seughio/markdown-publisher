@@ -116,7 +116,7 @@ $mdpub = "$bin\mdpub.exe"
 Pandoc 解析 Markdown，Lua 过滤器按文档类型组织内容，Typst 套用出版模板并生成临时 PDF。引擎通过 pypdf 和 Poppler 检查文字边界、字体嵌入、Unicode 映射与链接，检查通过后以原子操作替换目标文件，并返回页数和 SHA-256 摘要。[架构说明](docs/architecture.md)
 
 - **复现条件** · 固定原稿、资源、字体和工具版本。不同机器的字体回退可能影响分页。超宽表格、长公式和密集图件仍需在成稿中复核。
-- **验证环境** · 项目已在 Windows 11 上验证 Pandoc 3.8 和 3.9.0.2、Typst 0.14.2、Poppler 25.02.0 及 Codex CLI 0.177.4。Linux 和 macOS 尚未完成整包验证。Claude Code、Gemini CLI 与 WorkBuddy 提供安装指引，实际调用仍待验证。[已知限制](docs/known-limits.md)
+- **验证环境** · GitHub Actions 已在 Windows 与 Ubuntu 上完成 Python 3.11/3.12、Pandoc 3.8、Typst 0.14.2、Poppler、隔离安装及十布局转换验证。另在 Windows 11 本机测试 Pandoc 3.8/3.9.0.2、Poppler 25.02.0 和 Codex CLI 0.177.4。macOS 尚未验证。Claude Code、Gemini CLI 与 WorkBuddy 提供安装指引，实际调用仍待验证。[已知限制](docs/known-limits.md)
 - **输入文件** · 使用可信文稿和本地资源。涉及参考文献时，请备好所需的书目数据和 CSL 文件。[安全说明](SECURITY.md)
 
 ## 项目与许可

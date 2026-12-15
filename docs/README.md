@@ -47,4 +47,4 @@ python .\install\manage_skill.py install --host codex --scope project --project-
 
 引擎已在 Windows 11 上验证。Pandoc 3.8、3.9.0.2、Typst 0.14.2 与 Poppler 25.02.0 已验证。十种布局样稿和当前 Skill 的19项测试均有独立记录。
 
-Codex CLI 0.177.4 完成项目级 Skill 发现、明确触发及真实 PDF 转换验证。Claude Code 未在本轮实测，Gemini CLI 的模型调用受认证阻塞，WorkBuddy 的调用步骤未完成。三者按官方目录规范提供安装方法，但兼容性仍待各宿主实际运行验收。Linux 与 macOS 未完成发布验证。
+Codex CLI 0.177.4 完成项目级 Skill 发现、明确触发及真实 PDF 转换验证。Claude Code 未在本轮实测，Gemini CLI 的模型调用受认证阻塞，WorkBuddy 的调用步骤未完成。三者按官方目录规范提供安装方法，但兼容性仍待各宿主实际运行验收。GitHub Actions 已在 Windows 和 Ubuntu 完成 Python 3.11/3.12 的发行流水线验证，macOS 尚未验证。

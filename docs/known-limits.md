@@ -2,7 +2,7 @@
 
 ## 平台与外部依赖
 
-- 正式验证平台为 Windows 11。Linux 与 macOS 尚未完成整包安装和十布局发布验收。
+- GitHub Actions 已在 `windows-latest` 和 `ubuntu-latest` 对 Python 3.11/3.12 完成源码测试、wheel 构建、独立离线安装、工具诊断及十布局转换。Windows 11 另有本机验证。macOS 尚未实测。
 - Engine 正式验证版本为 Pandoc 3.8 和 3.9.0.2。Skill verifier 的19项行为测试另在 3.1.11.1、3.8 和 3.9.0.2 通过。verifier 解析兼容测试不扩大引擎支持范围，优先遵守 `mdpub doctor` 的版本诊断。
 - Typst 验证版本为 0.14.2。Poppler 25.02.0 的 `pdftotext` 与 `pdffonts` 用于 PDF 质量检查。
 - Pandoc、Typst、Poppler 及 Academic Notes、Technical Report、Editorial Essay、Consulting Report 所需的系统字体不随发行包独立安装。Developer Docs 与 Research Paper 所需 JetBrains Mono、Sarasa Mono SC、Libertinus Math 随 engine wheel 提供。

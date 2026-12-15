@@ -28,7 +28,7 @@ For the editable identity, original illustrations, full bilingual layout guides 
 
 ## Compatibility
 
-Windows 11, Python 3.12, Pandoc 3.9.0.2, Typst 0.14.2 and Poppler 25.02.0 were exercised. Pandoc 3.8 and verifier behavior were also tested. Linux and macOS are not yet validated for this release. Other Agent hosts have setup instructions but no invocation test.
+GitHub Actions completed the source tests, wheel build, detached offline installation and all ten layouts on Windows and Ubuntu with Python 3.11/3.12, Pandoc 3.8, Typst 0.14.2 and Poppler. Windows 11 was also tested locally with Pandoc 3.9.0.2. macOS remains unvalidated. Other Agent hosts have setup instructions but no invocation test.
 
 Use trusted Markdown, local resources and tool binaries. A document can reference local files accessible to the current account. This package is a local publishing tool, not a service for unrestricted external uploads. [Security policy](SECURITY.md)
 
