@@ -11,7 +11,7 @@ README.zh-CN.md,Markdown Publisher public candidate,Project file,MIT,retain,a48b
 SECURITY.md,Markdown Publisher public candidate,Project file,MIT,retain,78057100b80a33455a4c6cb2af5de1856ccfd965c7c2f369c2966360ddafd495
 THIRD-PARTY-NOTICES.md,Markdown Publisher public candidate,Project file,MIT,retain,418b3078336e825aac48cc170db06d53ace3e062b026b89be5f63cf1bade4fdf
 brand/README.md,Astra approved brand-kit repository payload,Original brand asset,MIT,retain,6c06b940d98915198f068350d9ae4d1508de6c348c066a4c476aac507389ce8b
-brand/SHA256SUMS,Astra approved brand-kit repository payload,Original brand asset,MIT,retain,dabfe872a75dac93d57989f02fc0970e83208b439c8429880475d22b37ee6c44
+brand/SHA256SUMS,Astra approved brand-kit repository payload,Original brand asset,MIT,retain,af56708fac5e0f1847d5dbf794d26ffb2672f9d55048a8f56cefa4a56a6ca254
 brand/SOURCES.md,Astra approved brand-kit repository payload,Original brand asset,MIT,retain,7c91b67fdf67ba52c0ce3e63d643a319e11df710c0895c2a33f52a3da7747159
 brand/applications.svg,Astra approved brand-kit repository payload,Original editable vector artwork,MIT,retain,563120aaa78bd31684f1711ee662af8cb6c086d0d3f95fd814ff6b9d18f519ef
 brand/artwork/before-after-mobile-zh.svg,Astra approved brand-kit repository payload,Original editable vector artwork,MIT,retain,6deafe18587b775c5bda32c91faa6b3cfb31c079e853568c154016b60c387753
@@ -132,16 +132,16 @@ brand/preview/github-markdown-LICENSE.txt,sindresorhus/github-markdown-css v5.9.
 brand/preview/github-markdown-dark.css,sindresorhus/github-markdown-css v5.9.0,Unmodified local reading stylesheet,MIT,retain,b45ead2db01f5856c4eb378f21f47da63f6b0ecf3be5d06385472164b7283df6
 brand/preview/github-markdown-light.css,sindresorhus/github-markdown-css v5.9.0,Unmodified local reading stylesheet,MIT,retain,de2d14b5290b8cf2af74c95e92560d9c00642ae72de0b856cece3e4eddb2d885
 brand/preview/guide.html,Astra approved brand-kit repository payload,Original brand asset,MIT,retain,413816b23fe27d289e0ecb7ff603e127dc22f5290dbacbbe8bf5947ab9caf724
-brand/preview/index.html,Astra approved brand-kit repository payload,Original brand asset,MIT,retain,1cea74aaf5ac930ae7680351b317247051735e95adcdf72654e058198a23fe2e
+brand/preview/index.html,Astra approved brand-kit repository payload,Original brand asset,MIT,retain,f6358e5bbd34d0c3a4fc7e48f15fd9e9830e0cc0d0b79b0b0520dfb7dce61a55
 brand/preview/installation.html,Astra approved brand-kit repository payload,Original brand asset,MIT,retain,6e5e3e828e1e6127e0209dc05b03499b4103269c600775cd93b2281de9da3f08
 brand/preview/layouts.html,Astra approved brand-kit repository payload,Original brand asset,MIT,retain,3c417fd988f59190e9063f17330bbd3d2d490939ecf1a461eb54b149f628101b
 brand/preview/layouts.zh-CN.html,Astra approved brand-kit repository payload,Original brand asset,MIT,retain,8a2465c9bfcd317e0492473c3dd741e569199f11bafbc56d17477a2af83ae7b5
-brand/preview/manual.zh-CN.html,Astra approved brand-kit repository payload,Original brand asset,MIT,retain,6b43c18fe71d022c0e73ae02a25c05e735530b02ccc86efe7a58e6db396f5f4a
+brand/preview/manual.zh-CN.html,Astra approved brand-kit repository payload,Original brand asset,MIT,retain,970e3ae0f2569e02c314ae928bcd236ab167dcce6a0a3c092f3a960785bdf73a
 brand/preview/notes.html,Astra approved brand-kit repository payload,Original brand asset,MIT,retain,7a776583b24b02ce7e565f9e7c90dd0f289105d53e365a9af93d8538f2859b57
 brand/preview/proof.css,Astra approved brand-kit repository payload,Original brand asset,MIT,retain,cdca3849f0b844ea78c7ea07130477e1057e659a7fae693c029fb6782a6e0471
 brand/preview/theme.js,Astra approved brand-kit repository payload,Original brand asset,MIT,retain,1109e7b28438b778f2cc5d33060eebe1a5f64cce2f1ddab94ce6fa75d1f3b9cb
 brand/preview/usage.zh-CN.html,Astra approved brand-kit repository payload,Original brand asset,MIT,retain,f83aafef517fa47fd52aa396006372a3fcb0c87b3886604717fde210d407348e
-brand/preview/zh-CN.html,Astra approved brand-kit repository payload,Original brand asset,MIT,retain,d8d25322db99aeb15c8fc02f86c0050e731c1e6b1db0fceae67703bc0c9606f6
+brand/preview/zh-CN.html,Astra approved brand-kit repository payload,Original brand asset,MIT,retain,f42ece1a67823fc08cb998889390dba18e64a81a27709015d6d86a65ec90119c
 brand/source/binding.typ,Astra approved brand-kit repository payload,Reproducible artwork source or proof,MIT,retain,d09e5d6d98a718050cfb994cb868e405c81358780c937580df3bd8327681ab42
 brand/source/board.py,Astra approved brand-kit repository payload,Reproducible artwork source or proof,MIT,retain,d449fc2aa0b0328c387c5bed2e4ee9cadf6080f18c6046b335d2f2ddc80e2f0c
 brand/source/build.py,Astra approved brand-kit repository payload,Reproducible artwork source or proof,MIT,retain,17979330c6f475ae426be7c8cffe27af61bf7aed4c57b31958d57e68defe4d8d
