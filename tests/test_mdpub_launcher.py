@@ -89,7 +89,10 @@ class MdpubLauncherTests(unittest.TestCase):
             pdf.write_bytes(b"%PDF-1.7")
             with mock.patch.object(launcher_module.shutil, "which", return_value=None):
                 command = launcher_module.command_for(["check", str(pdf.resolve()), "--format", "json"])
-            self.assertEqual(command, [str(engine), "check", str(pdf.resolve()), "--format", "json"])
+            self.assertTrue(Path(command[0]).samefile(engine))
+            self.assertEqual(command[1], "check")
+            self.assertTrue(Path(command[2]).samefile(pdf))
+            self.assertEqual(command[3:], ["--format", "json"])
 
     def test_failed_install_removes_partial_project_environment(self) -> None:
         with tempfile.TemporaryDirectory(prefix="mdpub-install-rollback-") as temporary:

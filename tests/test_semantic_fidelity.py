@@ -155,7 +155,7 @@ $$
         self.assertEqual(second_path.name, "sidecar-source.publish-draft-2.md")
         self.assertNotEqual(second_path, first_draft)
         self.assertEqual(first_draft.read_text(encoding="utf-8"), "keep this existing draft")
-        self.assertEqual(second_path.parent, self.source.parent)
+        self.assertTrue(os.path.samefile(second_path.parent, self.source.parent))
 
     def test_unapproved_content_and_relationship_changes_are_rejected(self) -> None:
         changes = {
