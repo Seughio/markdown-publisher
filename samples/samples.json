@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "kind": "markdown-publisher-gallery",
+  "engine": "Markdown Publisher 0.1.0",
+  "cases": [
+    {
+      "name": "academic-textbook",
+      "source": "source/academic-textbook.md",
+      "pdf": "academic-textbook.pdf",
+      "preview": "preview/academic-textbook.png",
+      "profile": "academic-notes",
+      "layout": "textbook",
+      "pages": 1,
+      "pdf_sha256": "01c5e4b51589a3d81676d966ac971885e88f4cb62f4dbd685c139ecb77f808cf",
+      "source_sha256": "6b649e429ab058faaaeaec1915d453485f01231b26d50c70185a703cb8267dda",
+      "result": "accepted PDF retained",
+      "preview_sha256": "82f7f2ca02740b8d1a51b2ef4f877c25ca0b515efa5d4be788d59ccabbbed22b",
+      "fonts": [
+        "LibertinusSerif-Regular-Identity-H",
+        "NewCMMath-Book-Identity-H",
+        "NotoSansSC-Bold-Identity-H",
+        "NotoSansSC-Regular-Identity-H"
+      ]
+    },
+    {
+      "name": "academic-annotated",
+      "source": "source/academic-annotated.md",
+      "pdf": "academic-annotated.pdf",
+      "preview": "preview/academic-annotated.png",
+      "profile": "academic-notes",
+      "layout": "annotated",
+      "pages": 1,
+      "pdf_sha256": "50a8867484a96675fc9957be98c63f056dea93fe4d991a905c0dde7091cf67aa",
+      "source_sha256": "ea62025c560fc6b9d6421b9a5793da9a80f471c9677a49811c83ee72657ef989",
+      "result": "accepted PDF retained",
+      "preview_sha256": "118b8da4e864b1835fc937b48d1963eb84b5d24267ec8af5a8e3dee6b8384f9c",
+      "fonts": [
+        "LibertinusSerif-Regular-Identity-H",
+        "NewCMMath-Book-Identity-H",
+        "NotoSansSC-Bold-Identity-H",
+        "NotoSansSC-Regular-Identity-H"
+      ]
+    },
+    {
+      "name": "academic-review",
+      "source": "source/academic-review.md",
+      "pdf": "academic-review.pdf",
+      "preview": "preview/academic-review.png",
+      "profile": "academic-notes",
+      "layout": "review",
+      "pages": 1,
+      "pdf_sha256": "f8aefec5a55e6d80d72ab7725cc3359695814681de300326a0000f6d4a0ec068",
+      "source_sha256": "1f4038eed78befa9f532c2ab7f8277bfaf69c5de1fa50f895126f7551e9d5d34",
+      "result": "accepted PDF retained",
+      "preview_sha256": "f8e3cbbac828bdb90baa3874e4a4fb774b9706c618603b3c130e515f15130602",
+      "fonts": [
+        "NewCMMath-Book-Identity-H",
+        "NotoSansSC-Bold-Identity-H",
+        "NotoSansSC-Regular-Identity-H"
+      ]
+    },
+    {
+      "name": "technical-engineering-review",
+      "source": "source/technical-engineering-review.md",
+      "pdf": "technical-engineering-review.pdf",
+      "preview": "preview/technical-engineering-review.png",
+      "profile": "technical-report",
+      "layout": "engineering-review",
+      "pages": 1,
+      "pdf_sha256": "69c75537782ef9f1f64b8164fd999b0b242b571d1c861b2171ff2db1cf56c193",
+      "source_sha256": "6c8baf641dfcd4050759923af17feb0544b3b30e3a354d52d2fb67776db07809",
+      "result": "rendered for public Gallery",
+      "preview_sha256": "06f6641666da242ae1999c98b852978c3d7cca001d66fe97495c88f0ef6c7897",
+      "fonts": [
+        "DejaVuSansMono",
+        "DejaVuSansMono-Bold",
+        "NotoSansSC-Bold-Identity-H",
+        "NotoSansSC-Medium-Identity-H",
+        "NotoSansSC-Regular-Identity-H"
+      ]
+    },
+    {
+      "name": "technical-publication",
+      "source": "source/technical-publication.md",
+      "pdf": "technical-publication.pdf",
+      "preview": "preview/technical-publication.png",
+      "profile": "technical-report",
+      "layout": "technical-publication",
+      "pages": 1,
+      "pdf_sha256": "4e476c5de88f1f22ff12774447439c8e9d7e528f1d4f97013767dbdccfdefc0c",
+      "source_sha256": "40afee3d830a6c1c69b34702c11f2c9d28764c36381a46b4e4ea1d47b70cdc9d",
+      "result": "accepted PDF retained",
+      "preview_sha256": "a4da2338ea074e41a1f8b639bbaa979a82afb572892cc257e87545ce87a5c5a4",
+      "fonts": [
+        "LibertinusSerif-Bold-Identity-H",
+        "LibertinusSerif-Regular-Identity-H",
+        "NotoSansSC-Bold-Identity-H",
+        "NotoSansSC-Medium-Identity-H",
+        "NotoSansSC-Regular-Identity-H"
+      ]
+    },
+    {
+      "name": "editorial-essay",
+      "source": "source/editorial-essay.md",
+      "pdf": "editorial-essay.pdf",
+      "preview": "preview/editorial-essay.png",
+      "profile": "editorial-essay",
+      "layout": "literary",
+      "pages": 1,
+      "pdf_sha256": "f26dbe278f597964958124690930f0574114a3dba00e5436225409b15b7ffa7f",
+      "source_sha256": "27a64a8ba874fa202a0c919d66abf193d5d99f05aa84297a76026d401ae54599",
+      "result": "rendered for public Gallery",
+      "preview_sha256": "8d5fa9e0cd2ed3a863c3189069d28488d965117bf1055172356151ee22a33c29",
+      "fonts": [
+        "DejaVuSansMono-Bold",
+        "LibertinusSerif-Regular-Identity-H",
+        "NotoSerifSC-Bold-Identity-H",
+        "NotoSerifSC-Regular-Identity-H"
+      ]
+    },
+    {
+      "name": "consulting-report",
+      "source": "source/consulting-report.md",
+      "pdf": "consulting-report.pdf",
+      "preview": "preview/consulting-report.png",
+      "profile": "consulting-report",
+      "layout": "executive-analysis",
+      "pages": 1,
+      "pdf_sha256": "275fca339835388b175368d47364ba95181c3d6e311fdcf008cf5da68cf414f3",
+      "source_sha256": "beed8e294f13a849918e99f53bdfb3c560073cdb71dea0c48abe6e7e9b1ba606",
+      "result": "rendered for public Gallery",
+      "preview_sha256": "7a556cd4e08e652db6b130e0801f9edc85f43cca589bdfeafdf936b0342b1f01",
+      "fonts": [
+        "DejaVuSansMono",
+        "NotoSansSC-Bold-Identity-H",
+        "NotoSansSC-Medium-Identity-H",
+        "NotoSansSC-Regular-Identity-H",
+        "NotoSerifSC-Bold-Identity-H"
+      ]
+    },
+    {
+      "name": "developer-docs",
+      "source": "source/developer-docs.md",
+      "pdf": "developer-docs.pdf",
+      "preview": "preview/developer-docs.png",
+      "profile": "developer-docs",
+      "layout": "field-guide",
+      "pages": 1,
+      "pdf_sha256": "aef5d5c8440d890dc8c0f685c6a2d7fa1760b79e97289c6f23cd522e0d385265",
+      "source_sha256": "16b7521886b5408f67a90db661cac4739f374a360c6248b1ccd621b228b0c7af",
+      "result": "accepted PDF retained",
+      "preview_sha256": "6968427de035e7a08cadc072784a2911ede7699b792187832ada4e99582e868a",
+      "fonts": [
+        "JetBrainsMono-Medium",
+        "JetBrainsMono-Regular",
+        "JetBrainsMono-SemiBold",
+        "NotoSansSC-Bold-Identity-H",
+        "NotoSansSC-Regular-Identity-H"
+      ]
+    },
+    {
+      "name": "research-journal",
+      "source": "source/research-journal.md",
+      "pdf": "research-journal.pdf",
+      "preview": "preview/research-journal.png",
+      "profile": "research-paper",
+      "layout": "journal",
+      "pages": 1,
+      "pdf_sha256": "46f24811b535eea855dc80b25e204939afc6242c06bd4d1a4f55fe49250437a8",
+      "source_sha256": "27ff7c3b0ef893df0098f59a7b49fba267e11c880a556856e7cc31ca72c10c4f",
+      "result": "accepted PDF retained",
+      "preview_sha256": "671d210edf1a6a01ef94408babf89ffd07879ddde3159514e872d98b298a084c",
+      "fonts": [
+        "LibertinusMath-Regular-Identity-H",
+        "LibertinusSerif-Bold-Identity-H",
+        "LibertinusSerif-Regular-Identity-H",
+        "NotoSansSC-Bold-Identity-H",
+        "NotoSansSC-Medium-Identity-H"
+      ]
+    },
+    {
+      "name": "research-review",
+      "source": "source/research-review.md",
+      "pdf": "research-review.pdf",
+      "preview": "preview/research-review.png",
+      "profile": "research-paper",
+      "layout": "review",
+      "pages": 1,
+      "pdf_sha256": "cf921e7c032d31ad605ab23205986eeb40710159ba5ac7ab9758f792f79350d2",
+      "source_sha256": "99d1224630ced181a2bdcd0cac7031df99b8fd474df8f5f59dfc82b7ead5dd08",
+      "result": "rendered for public Gallery",
+      "preview_sha256": "8e0bc633cbdf5882e3e923925be348c39d3a8066b63e799e33327f1da424a199",
+      "fonts": [
+        "LibertinusSerif-Bold-Identity-H",
+        "LibertinusSerif-Regular-Identity-H",
+        "NotoSansSC-Bold-Identity-H",
+        "NotoSansSC-Medium-Identity-H"
+      ]
+    }
+  ]
+}

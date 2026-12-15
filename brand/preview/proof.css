@@ -1,0 +1,23 @@
+/* Only the reader frame is local. Article styles come from github-markdown-css. */
+:root { color-scheme: light dark; --border: #d1d9e0; --quiet: #59636e; --link: #0969da }
+:root[data-tone=dark] { color-scheme: dark; --border: #3d444d; --quiet: #9198a1; --link: #4493f8 }
+:root[data-tone=light] { color-scheme: light }
+body { margin: 0; background: light-dark(#fff,#0d1117); color: light-dark(#1f2328,#f0f6fc) }
+main { max-width: 960px; margin: 24px auto 64px; border: 1px solid var(--border); border-radius: 6px }
+header { display: flex; align-items: center; gap: 12px; height: 48px; padding: 0 14px 0 18px;
+  border-bottom: 1px solid var(--border); font: 14px/1.4 -apple-system, 'Segoe UI', sans-serif }
+header strong { box-sizing: border-box; line-height: 47px; border-bottom: 2px solid #fd8c73; font-weight: 600 }
+header span { margin-left: auto; font-size: 12px; color: var(--quiet) }
+button { color: var(--quiet); display: grid; place-items: center; background: none; border-radius: 6px;
+  border: 1px solid var(--border); width: 32px; height: 32px; cursor: pointer }
+button:hover { color: var(--link) }
+article { padding: 32px; border-radius: 0 0 6px 6px }
+:target { scroll-margin: 16px }
+@media (max-width: 999px) {
+  main { margin: 0; border: 0 }
+}
+@media (max-width: 767px) {
+  article { padding: 16px }
+  header { gap: 8px; padding-left: 16px }
+}
+@media (max-width: 480px) { header span { display: none } header button { margin-left: auto } }

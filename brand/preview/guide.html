@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markdown Publisher · docs/guide.md</title>
+<link rel="icon" href="../identity/favicon.svg">
+<link rel="stylesheet" href="proof.css">
+<link rel="stylesheet" id="light" href="github-markdown-light.css" media="(prefers-color-scheme: light)">
+<link rel="stylesheet" id="dark" href="github-markdown-dark.css" media="(prefers-color-scheme: dark)">
+<script defer src="theme.js"></script>
+</head>
+<body>
+<main>
+<header>
+  <strong>docs/guide.md</strong><span>Local preview</span>
+  <button type="button" title="Change theme" aria-label="Change theme">
+    <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+      <circle cx="9" cy="9" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M9 2a7 7 0 0 1 0 14Z" fill="currentColor"/>
+    </svg>
+  </button>
+</header>
+<article class="markdown-body">
+<p><a href="index.html">Markdown Publisher</a> · <a href="usage.zh-CN.html">简体中文使用指南</a> · <a href="layouts.html">Printed examples</a></p>
+<h1 id="publish-a-markdown-document">Publish a Markdown document</h1>
+<p>Use the <a href="index.html#quick-start">source quick start</a> or <a href="index.html#offline-installation">offline installer</a> to set up the engine and the PowerShell variable <code>$mdpub</code>. The examples below run in that shell, from the project root.</p>
+<h2 id="choose-a-layout">Choose a layout</h2>
+<p>The profile describes the kind of document. The layout describes how the reader will use it. An instructor might teach from a worked example, annotate a definition beside the text, or prepare a revision sheet. All three belong to <code>academic-notes</code>.</p>
+<pre lang="powershell"><code>&amp; <span class="pl-v">$mdpub</span> profiles --format json
+<span class="pl-v">$dir</span> = <span class="pl-s">&quot;</span><span class="pl-s">samples/source</span><span class="pl-s">&quot;</span>
+<span class="pl-v">$file</span> = <span class="pl-s">&quot;</span><span class="pl-s">academic-annotated.md</span><span class="pl-s">&quot;</span>
+<span class="pl-v">$paper</span> = <span class="pl-s">&quot;</span><span class="pl-s">$</span><span class="pl-s">dir/</span><span class="pl-s">$</span><span class="pl-s">file</span><span class="pl-s">&quot;</span>
+&amp; <span class="pl-v">$mdpub</span> inspect <span class="pl-v">$paper</span>
+&amp; <span class="pl-v">$mdpub</span> convert <span class="pl-v">$paper</span> `
+  --profile academic-notes `
+  --layout annotated `
+  -o notes.pdf
+</code></pre>
+<p><a href="layouts.html#academic-notes">Compare the three teaching layouts</a> · <a href="../../samples/source/academic-annotated.md">View the original</a> · <a href="../../samples/academic-annotated.pdf">Read the reference PDF</a></p>
+<p>To keep a layout choice with your manuscript, put the metadata block at the start of the file. For example, save the following as <code>lesson.md</code> in a new working directory.</p>
+<pre lang="markdown"><code>---
+title: &quot;Reading a Page&quot;
+document-type: academic-notes
+layout: annotated
+lang: en
+---
+
+# A note in the margin
+
+Keep a short explanation near
+the phrase it qualifies.
+
+::: {.note}
+An extended discussion belongs
+in the body.
+:::
+</code></pre>
+<p>Pass the path of the new file to <code>convert</code>. Without <code>-o</code>, the engine writes <code>lesson.pdf</code> next to it. Flags override the matching metadata fields. Use a new output name to keep an earlier edition.</p>
+<h2 id="check-the-result">Check the result</h2>
+<pre lang="powershell"><code>&amp; <span class="pl-v">$mdpub</span> check notes.pdf `
+  --format json
+</code></pre>
+<p><code>convert</code> already checks the PDF before replacing an existing target. Use <code>check</code> to inspect a saved copy. Compare the page count, font list and SHA-256 digest with your own previous build. To reproduce the same bytes, keep the exact input files, fonts and toolchain fixed.</p>
+<p>For a different format, use the <a href="layouts.html">layout index</a>. Every entry has a small example, a full manuscript and its printed page. Each input is UTF-8 Markdown. Keep the layout-specific markup with the profile that defines it.</p>
+<h2 id="use-the-skill">Use the Skill</h2>
+<p>Once you have <a href="index.html#agent-skill">installed the Skill</a>, tell it the audience and the reading task. An ordinary request can select the layout without changing the text.</p>
+<blockquote>
+<p>$markdown-publisher Publish my lecture notes for a class reading alongside the examples. Keep my wording and tell me which layout you chose.</p>
+</blockquote>
+<p>If a passage already explains a nearby term, you may want it in the margin. Ask for that specific markup and approve the changes separately.</p>
+<blockquote>
+<p>$markdown-publisher On a copy of my annotated notes, mark only the short definition following the first paragraph as a note. Show the diff and verify the text and PDF before replacing the output.</p>
+</blockquote>
+<p>Keep the original, the draft and the verification result together. The <a href="../../skill/markdown-publisher/references/preservation-and-authorization.md">authorization guide</a> describes the allowed changes and the verification steps.</p>
+<h2 id="diagnose-a-conversion">Diagnose a conversion</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>First check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Missing tool or font</td>
+<td>Run <code>&amp; $mdpub doctor</code>. Check the <a href="installation.html">font setup</a> and the versions in <a href="../../docs/known-limits.md">known limits</a>.</td>
+</tr>
+<tr>
+<td>Unsupported combination</td>
+<td>Read <code>&amp; $mdpub profiles --format json</code>. Match the layout to its profile.</td>
+</tr>
+<tr>
+<td>Missing image or reference</td>
+<td>Check the path relative to the Markdown file. Provide the local bibliography and style file if required.</td>
+</tr>
+<tr>
+<td>A table, long equation or figure is crowded</td>
+<td>Inspect the final PDF. Review the surrounding source and the relevant profile instructions before editing.</td>
+</tr>
+</tbody>
+</table>
+<p>Use <a href="../../SECURITY.md">trusted local inputs</a>. The Skill runs in the agent host you chose. Its data handling depends on that host.</p>
+<p><a href="../../docs/architecture.md">Architecture</a> · <a href="../../docs/hosts.md">Host notes</a> · <a href="../../docs/brand/design-notes.pdf">Design Notes PDF</a> · <a href="../../LICENSE">License</a></p>
+</article>
+</main>
+</body>
+</html>

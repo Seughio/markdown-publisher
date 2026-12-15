@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markdown Publisher · docs/installation.md</title>
+<link rel="icon" href="../identity/favicon.svg">
+<link rel="stylesheet" href="proof.css">
+<link rel="stylesheet" id="light" href="github-markdown-light.css" media="(prefers-color-scheme: light)">
+<link rel="stylesheet" id="dark" href="github-markdown-dark.css" media="(prefers-color-scheme: dark)">
+<script defer src="theme.js"></script>
+</head>
+<body>
+<main>
+<header>
+  <strong>docs/installation.md</strong><span>Local preview</span>
+  <button type="button" title="Change theme" aria-label="Change theme">
+    <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+      <circle cx="9" cy="9" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M9 2a7 7 0 0 1 0 14Z" fill="currentColor"/>
+    </svg>
+  </button>
+</header>
+<article class="markdown-body">
+<h1 id="installation">Installation</h1>
+<p>Use Python 3.11 or newer. Install Pandoc, Typst, Poppler, and any required system fonts separately. Their tested versions and supported Agent hosts are listed in <a href="../../docs/hosts.md">hosts.md</a>.</p>
+<p>Install static Noto Sans SC and Noto Serif SC, or set <code>TYPST_FONT_PATHS</code> to their directory. Typst supplies the default Libertinus Serif, New Computer Modern Math, and DejaVu Sans Mono. The engine bundles the additional code and math fonts required by Developer Docs and Research Paper. <a href="https://github.com/notofonts/noto-cjk">Noto CJK fonts</a></p>
+<p>From the extracted release package, create a project-local engine installation:</p>
+<pre lang="powershell"><code>python .\install\manage_engine.py install --project-root .
+</code></pre>
+<p>Install the Skill for a Codex project:</p>
+<pre lang="powershell"><code>python .\install\manage_skill.py install --host codex --scope project --project-root .
+</code></pre>
+<p>For other hosts and maintenance commands, see <a href="usage.zh-CN.html">usage.md</a>. Verify the release file hashes with <code>python install/verify_release.py</code> before installation.</p>
+</article>
+</main>
+</body>
+</html>

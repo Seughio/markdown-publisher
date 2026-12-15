@@ -1,0 +1,9 @@
+# Graphics and reading proofs only. Install outside the publishing environment.
+cmarkgfm==2025.10.22
+fonttools==4.69.1
+numpy==2.5.5
+pillow==13.0.0
+Pygments==2.21.0
+pypdf==6.21.4
+resvg-py==0.5.0
+uharfbuzz==0.57.0

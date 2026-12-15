@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markdown Publisher · README.zh-CN.md</title>
+<link rel="icon" href="../identity/favicon.svg">
+<link rel="stylesheet" href="proof.css">
+<link rel="stylesheet" id="light" href="github-markdown-light.css" media="(prefers-color-scheme: light)">
+<link rel="stylesheet" id="dark" href="github-markdown-dark.css" media="(prefers-color-scheme: dark)">
+<script defer src="theme.js"></script>
+</head>
+<body>
+<main>
+<header>
+  <strong>README.zh-CN.md</strong><span>本地预览</span>
+  <button type="button" title="切换深浅色" aria-label="切换深浅色">
+    <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+      <circle cx="9" cy="9" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M9 2a7 7 0 0 1 0 14Z" fill="currentColor"/>
+    </svg>
+  </button>
+</header>
+<article class="markdown-body">
+<p><picture><source media="(max-width: 700px)" srcset="../../docs/brand/hero-mobile-zh.png"><img src="../../docs/brand/hero-zh.png" width="100%" alt="Markdown Publisher · From Markdown to Publication. 六类文档，十种布局，在本地将 Markdown 排版成 PDF。"></picture></p>
+<p align="center">
+  <a href="#快速开始"><picture><source media="(max-width: 700px)" srcset="../../docs/brand/nav/start-mobile-zh.svg"><img src="../../docs/brand/nav/start-zh.svg" alt="快速开始"></picture></a> &nbsp; <a href="#版式选择"><picture><source media="(max-width: 700px)" srcset="../../docs/brand/nav/layouts-mobile-zh.svg"><img src="../../docs/brand/nav/layouts-zh.svg" alt="浏览版式"></picture></a> &nbsp; <a href="manual.zh-CN.html"><picture><source media="(max-width: 700px)" srcset="../../docs/brand/nav/guide-mobile-zh.svg"><img src="../../docs/brand/nav/guide-zh.svg" alt="使用指南"></picture></a>
+</p>
+<p align="center"><a href="index.html">English</a> · <b>简体中文</b> · <a href="#agent-skill">Agent Skill</a> · <a href="#离线安装">离线安装</a></p>
+<p><strong>Markdown Publisher</strong> 在本地将 Markdown 文稿排版成 PDF。你可以在命令行指定版式，也可以告诉 <a href="#agent-skill">Agent Skill</a> 文稿写给谁、用来做什么，由它选择合适的布局。两种方式都调用 <code>mdpub</code> 引擎。命令行可以独立使用。</p>
+<h2 id="版式选择">版式选择</h2>
+<p><picture><source media="(max-width: 700px)" srcset="../../docs/brand/gallery-mobile-zh.png"><img src="../../docs/brand/gallery-zh.png" width="100%" alt="六张完整的 PDF 出版页，依次为学术笔记、技术报告、研究论文、咨询报告、评论文章和开发者文档。"></picture></p>
+<p><a href="../../docs/brand/design-notes.pdf">翻阅十种布局的 PDF 样册</a> · <a href="../../docs/brand/press/folio.png">整页对照</a> · <a href="notes.html">逐篇查看源稿</a></p>
+<p>先选文档类型（<code>--profile</code>），再按阅读目的选择布局（<code>--layout</code>）。点击布局标识，可以对照整页、放大细节和源稿。例如，同样是 <code>review</code>，在学术笔记中用于复习自测，在研究论文中则用于比较研究方法和归纳结论。</p>
+<table>
+<thead>
+<tr>
+<th>文档类型</th>
+<th>布局与阅读目的</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>学术笔记</strong><br><code>academic-notes</code></td>
+<td><a href="layouts.zh-CN.html#%E6%95%99%E6%9D%90%E8%AE%B2%E4%B9%89"><code>textbook</code></a> 跟着例题推导<br><a href="layouts.zh-CN.html#%E8%BE%B9%E6%B3%A8%E8%AE%B2%E4%B9%89"><code>annotated</code></a> 对照原文与边注<br><a href="layouts.zh-CN.html#%E5%A4%8D%E4%B9%A0%E6%8F%90%E8%A6%81"><code>review</code></a> 回忆与自测</td>
+</tr>
+<tr>
+<td><strong>技术报告</strong><br><code>technical-report</code></td>
+<td><a href="layouts.zh-CN.html#%E5%B7%A5%E7%A8%8B%E5%AE%A1%E6%9F%A5"><code>engineering-review</code></a> 核查试验结论<br><a href="layouts.zh-CN.html#%E6%8A%80%E6%9C%AF%E5%87%BA%E7%89%88"><code>technical-publication</code></a> 并读两个子系统</td>
+</tr>
+<tr>
+<td><strong>评论文章</strong><br><code>editorial-essay</code></td>
+<td><a href="layouts.zh-CN.html#%E6%96%87%E5%AD%A6%E8%AE%BA%E8%BF%B0"><code>literary</code></a> 连续阅读散文</td>
+</tr>
+<tr>
+<td><strong>咨询报告</strong><br><code>consulting-report</code></td>
+<td><a href="layouts.zh-CN.html#%E5%86%B3%E7%AD%96%E5%88%86%E6%9E%90"><code>executive-analysis</code></a> 据指标判断方案</td>
+</tr>
+<tr>
+<td><strong>开发者文档</strong><br><code>developer-docs</code></td>
+<td><a href="layouts.zh-CN.html#%E5%AE%9E%E7%94%A8%E6%8C%87%E5%8D%97"><code>field-guide</code></a> 执行命令并核对输出</td>
+</tr>
+<tr>
+<td><strong>研究论文</strong><br><code>research-paper</code></td>
+<td><a href="layouts.zh-CN.html#%E6%9C%9F%E5%88%8A%E8%AE%BA%E6%96%87"><code>journal</code></a> 核对公式与量纲<br><a href="layouts.zh-CN.html#%E6%96%87%E7%8C%AE%E7%BB%BC%E8%BF%B0"><code>review</code></a> 比较研究并归纳结论</td>
+</tr>
+</tbody>
+</table>
+<p><a href="layouts.zh-CN.html">浏览全部十种布局</a> · <a href="../../samples/ATTRIBUTION.md">样稿归属</a> · <a href="../../samples/samples.json">文件校验值</a></p>
+<p>封面的五张页面均取自本项目的<a href="notes.html">设计札记</a>。最前方的两页分别是<a href="../../docs/brand/press/reduction.pdf">缩图细节研究</a>和<a href="../../docs/brand/press/colour.pdf">色彩对比度报告</a>。</p>
+<h2 id="快速开始">快速开始</h2>
+<p>下面的命令在<strong>源码根目录</strong>用 Windows PowerShell 执行。请先安装 Python 3.11 或更高版本、Pandoc 3.8 或 3.9、Typst 0.14.2 和 Poppler，确保 <code>PATH</code> 中能找到 <code>pdftotext</code> 与 <code>pdffonts</code>。安装静态版 <strong>Noto Sans SC</strong> 和 <strong>Noto Serif SC</strong>，也可用 <code>TYPST_FONT_PATHS</code> 指向字体目录。<a href="installation.html">字体配置</a> · <a href="#%E7%A6%BB%E7%BA%BF%E5%AE%89%E8%A3%85">使用离线包</a></p>
+<pre lang="powershell"><code>python -m venv .venv
+<span class="pl-v">$bin</span> = <span class="pl-s">&quot;</span><span class="pl-s">.\.venv\Scripts</span><span class="pl-s">&quot;</span>
+&amp; <span class="pl-s">&quot;</span><span class="pl-s">$</span><span class="pl-s">bin\pip.exe</span><span class="pl-s">&quot;</span> install .
+<span class="pl-v">$mdpub</span> = <span class="pl-s">&quot;</span><span class="pl-s">$</span><span class="pl-s">bin\mdpub.exe</span><span class="pl-s">&quot;</span>
+&amp; <span class="pl-v">$mdpub</span> doctor
+
+<span class="pl-v">$dir</span> = <span class="pl-s">&quot;</span><span class="pl-s">samples/source</span><span class="pl-s">&quot;</span>
+<span class="pl-v">$src</span> = <span class="pl-s">&quot;</span><span class="pl-s">$</span><span class="pl-s">dir/research-journal.md</span><span class="pl-s">&quot;</span>
+&amp; <span class="pl-v">$mdpub</span> convert <span class="pl-v">$src</span> `
+  --profile research-paper `
+  --layout journal -o paper.pdf
+</code></pre>
+<p>打开 <code>paper.pdf</code>，对照源稿第 10 至 19 行。期刊版式为阻抗公式添加了编号，参数表中的数值和单位也已逐行对齐。</p>
+<p><picture><source media="(max-width: 700px)" srcset="../../docs/brand/before-after-mobile-zh.png"><img src="../../docs/brand/before-after-zh.png" width="100%" alt="期刊论文源稿第 10 至 19 行排版后的阻抗公式、编号及参数表。"></picture></p>
+<p><a href="../../samples/source/research-journal.md">阅读 Markdown 源稿</a> · <a href="../../samples/research-journal.pdf">查看 PDF</a> · <a href="../../samples/preview/research-journal.png">查看完整页面</a></p>
+<h2 id="出版流程">出版流程</h2>
+<p><picture><source media="(max-width: 700px)" srcset="../../docs/brand/workflow-mobile-zh.png"><img src="../../docs/brand/workflow-zh.png" width="100%" alt="命令行直接调用 mdpub。Agent Skill 根据读者和用途选择版式，经授权可在副本上增强语义。两条路径都由 mdpub 排版并检查 PDF。"></picture></p>
+<p>在<strong>命令行</strong>中，显式传入的 <code>--profile</code> 和 <code>--layout</code> 优先于文稿开头的对应元数据（<code>document-type</code> 或 <code>profile</code>，以及 <code>layout</code>）。若两处均未指定，引擎使用 <code>academic-notes</code> 和 <code>textbook</code>。只指定文档类型时，采用该类型的默认布局。</p>
+<pre lang="powershell"><code>&amp; <span class="pl-v">$mdpub</span> profiles --format json
+&amp; <span class="pl-v">$mdpub</span> inspect <span class="pl-v">$src</span>
+&amp; <span class="pl-v">$mdpub</span> check paper.pdf
+</code></pre>
+<p>三条命令分别用于列出已安装的文档类型与布局、分析文稿结构、独立检查 PDF。正常转换时，引擎会自动检查输出。</p>
+<h3 id="agent-skill">Agent Skill</h3>
+<p>首次在源码目录中使用 Codex 时，将<a href="../../skill/markdown-publisher/SKILL.md">完整技能目录</a>复制到 <code>.agents/skills/markdown-publisher</code>。复制一次即可。在快速开始所用的终端里设置 <code>MDPUB_EXECUTABLE</code>，然后从该终端启动 Codex。新开终端时需重新设置这个变量。</p>
+<pre lang="powershell"><code><span class="pl-v">$skills</span> = <span class="pl-s">&quot;</span><span class="pl-s">.agents/skills</span><span class="pl-s">&quot;</span>
+<span class="pl-en">New-Item</span> -ItemType Directory `
+  -Force <span class="pl-v">$skills</span> | <span class="pl-en">Out-Null</span>
+<span class="pl-en">Copy-Item</span> -Recurse `
+  skill/markdown-publisher <span class="pl-v">$skills</span>
+<span class="pl-v">$env:MDPUB_EXECUTABLE</span> = `
+  (<span class="pl-en">Resolve-Path</span> <span class="pl-v">$mdpub</span>).Path
+</code></pre>
+<blockquote>
+<p>$markdown-publisher 将 samples/source/research-journal.md 排成供期刊读者阅读的 paper.pdf。保留原文，告诉我采用了哪种布局。</p>
+</blockquote>
+<p>Skill 优先遵循你明确指定的版式，再依次参考读者与用途、文稿元数据和正文结构。缺少有效线索时，使用默认布局。<a href="../../skill/markdown-publisher/references/profile-routing.md">选型规则</a> · <a href="../../docs/hosts.md">宿主安装指南</a></p>
+<h3 id="内容保真">内容保真</h3>
+<p>普通转换只读取原稿。经你明确授权后，Skill 可以为已有内容添加语义标记，例如将一段文字标为定义或解题步骤。</p>
+<ol>
+<li>在原稿旁创建 <code>*.publish-draft.md</code> 副本，展示逐项差异，记录获准添加的标记。</li>
+<li>比对原文和副本，检查标题层级与顺序、表格关系、代码、公式、引用及资源指向。</li>
+<li>检查候选 PDF 的文本覆盖情况。只有原稿、副本和候选 PDF 的哈希都与验证记录一致，候选文件才会替换目标 PDF。</li>
+</ol>
+<p>验证失败时保留已有输出。改写原文、修订数据或改变论点需要另行授权。<a href="../../skill/markdown-publisher/references/preservation-and-authorization.md">保真检查与授权规则</a></p>
+<h2 id="离线安装">离线安装</h2>
+<p>如果解压后的安装包中有 <code>release.json</code>、<code>SHA256SUMS.json</code> 和 <code>engine/</code>，可以使用随包提供的 wheel 安装引擎，省去从源码安装的步骤。外部工具和字体仍需按上文准备。</p>
+<pre lang="powershell"><code>python install/verify_release.py
+python install/manage_engine.py `
+  install --project-root .
+python install/manage_engine.py `
+  doctor --project-root .
+<span class="pl-v">$bin</span> = <span class="pl-s">&quot;</span><span class="pl-s">.\.mdpub\Scripts</span><span class="pl-s">&quot;</span>
+<span class="pl-v">$mdpub</span> = <span class="pl-s">&quot;</span><span class="pl-s">$</span><span class="pl-s">bin\mdpub.exe</span><span class="pl-s">&quot;</span>
+</code></pre>
+<p>随后从<a href="#%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B">快速开始</a>中的 <code>$dir = &quot;samples/source&quot;</code> 一行继续执行。如需安装 Skill，执行 <code>python install/manage_skill.py install --host codex --scope project --project-root .</code> 后开启新会话。启动器可以自动发现项目中的 <code>.mdpub</code> 环境。</p>
+<h2 id="技术架构与兼容性">技术架构与兼容性</h2>
+<p>Pandoc 解析 Markdown，Lua 过滤器按文档类型组织内容，Typst 套用出版模板并生成临时 PDF。引擎通过 pypdf 和 Poppler 检查文字边界、字体嵌入、Unicode 映射与链接，检查通过后以原子操作替换目标文件，并返回页数和 SHA-256 摘要。<a href="../../docs/architecture.md">架构说明</a></p>
+<ul>
+<li><strong>复现条件</strong> · 固定原稿、资源、字体和工具版本。不同机器的字体回退可能影响分页。超宽表格、长公式和密集图件仍需在成稿中复核。</li>
+<li><strong>验证环境</strong> · 项目已在 Windows 11 上验证 Pandoc 3.8 和 3.9.0.2、Typst 0.14.2、Poppler 25.02.0 及 Codex CLI 0.177.4。Linux 和 macOS 尚未完成整包验证。Claude Code、Gemini CLI 与 WorkBuddy 提供安装指引，实际调用仍待验证。<a href="../../docs/known-limits.md">已知限制</a></li>
+<li><strong>输入文件</strong> · 使用可信文稿和本地资源。涉及参考文献时，请备好所需的书目数据和 CSL 文件。<a href="../../SECURITY.md">安全说明</a></li>
+</ul>
+<h2 id="项目与许可">项目与许可</h2>
+<p>项目原创内容采用 <a href="../../LICENSE">MIT 许可证</a>，随附字体和依赖保留<a href="../../THIRD-PARTY-NOTICES.md">上游许可条款</a>。<a href="../../LICENSE-AUDIT.md">授权审计</a> · <a href="notes.html">插图与排版说明</a></p>
+<p><a href="manual.zh-CN.html">用户手册</a> · <a href="usage.zh-CN.html">使用指南</a> · <a href="../../docs/maintenance.md">维护指南</a> · <a href="../../CONTRIBUTING.md">贡献指南</a> · <a href="../../CHANGELOG.md">变更记录</a> · <a href="../../docs/brand/board.png">品牌总览板</a> · <a href="../../docs/brand/social-preview.png">社交封面</a></p>
+<p><em>Editorial elegance. Engineering precision.</em></p>
+</article>
+</main>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Reviewed sources and plates use byte-level SHA-256 records.
+/README*.md text eol=lf
+/BRAND.md text eol=lf
+/docs/guide.md text eol=lf
+/docs/brand/** text=auto eol=lf
+/brand/** text=auto eol=lf
+/brand/**/*.ttf binary
+/brand/**/*.png binary
+/docs/brand/**/*.png binary
+/docs/brand/**/*.pdf binary
+/samples/source/*.md text eol=lf
+/skill/markdown-publisher/references/examples/fixtures/*.md text eol=lf

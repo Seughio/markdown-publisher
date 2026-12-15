@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markdown Publisher · docs/README.md</title>
+<link rel="icon" href="../identity/favicon.svg">
+<link rel="stylesheet" href="proof.css">
+<link rel="stylesheet" id="light" href="github-markdown-light.css" media="(prefers-color-scheme: light)">
+<link rel="stylesheet" id="dark" href="github-markdown-dark.css" media="(prefers-color-scheme: dark)">
+<script defer src="theme.js"></script>
+</head>
+<body>
+<main>
+<header>
+  <strong>docs/README.md</strong><span>本地预览</span>
+  <button type="button" title="切换深浅色" aria-label="切换深浅色">
+    <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+      <circle cx="9" cy="9" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M9 2a7 7 0 0 1 0 14Z" fill="currentColor"/>
+    </svg>
+  </button>
+</header>
+<article class="markdown-body">
+<h1 id="markdown-publisher-v010-用户手册">Markdown Publisher v0.1.0 用户手册</h1>
+<p>Markdown Publisher 将普通 Markdown 转换为出版级 PDF。出版引擎负责稳定排版，Agent Skill 根据文稿用途选择六类文档中的十种布局。日常任务通常只需一句话。</p>
+<h2 id="快速开始">快速开始</h2>
+<p>在 Windows 11 上准备 Python 3.11 或更高版本、Pandoc 3.8 或 3.9、Typst 0.14.2，以及 Poppler 25.02.0。PDF 质量检查需要 <code>pdftotext</code> 和 <code>pdffonts</code> 位于 PATH。Pandoc 与 Typst 独立于 Python wheel 安装，发布包不修改系统 PATH。</p>
+<p>解压发布目录后，在项目根目录执行：</p>
+<pre lang="powershell"><code>python .\install\manage_engine.py install --project-root .
+python .\install\manage_engine.py doctor --project-root .
+</code></pre>
+<p>引擎安装在项目本地 <code>.mdpub</code>。每个项目单独安装，无需激活虚拟环境。执行转换：</p>
+<pre lang="powershell"><code>&amp; .\.mdpub\Scripts\mdpub.exe convert <span class="pl-s">&quot;</span><span class="pl-s">C:\docs\notes.md</span><span class="pl-s">&quot;</span> --format json
+</code></pre>
+<p>安装 Skill 后，也可通过其 launcher 调用同一项目引擎。</p>
+<h2 id="skill-安装">Skill 安装</h2>
+<p>在发布目录中运行以下命令，将 Skill 安装到当前项目：</p>
+<pre lang="powershell"><code>python .\install\manage_skill.py install --host codex --scope project --project-root .
+</code></pre>
+<p>用户级安装可用 <code>--scope user</code>，目录为宿主的个人 Skills 目录。安装器拒绝覆盖任何已有同名目录。升级只处理带本工具标记的安装，并自动保留上一版备份。卸载将已管理目录移出发现路径并放入 <code>.mdpub-backups</code>，不会直接删除内容。</p>
+<p>安装完成后启动新会话。在提示中可直接说“把这个 Markdown 转成适合课堂讲解的 PDF”，或显式指定布局“按 Research Paper / Journal 转换”。语义增强必须获得单独授权，原稿保持不变。</p>
+<p>详见<a href="../../docs/hosts.md">宿主安装指南</a>及<a href="../../docs/maintenance.md">升级、卸载与恢复</a>。</p>
+<h2 id="常用任务">常用任务</h2>
+<ul>
+<li>普通转换与自动选型：<a href="usage.zh-CN.html#%E6%99%AE%E9%80%9A%E8%BD%AC%E6%8D%A2%E5%92%8C%E6%99%BA%E8%83%BD%E9%80%89%E5%9E%8B">自然语言转换</a></li>
+<li>指定 Profile/Layout：<a href="usage.zh-CN.html#%E6%98%8E%E7%A1%AE%E6%8C%87%E5%AE%9A%E5%B8%83%E5%B1%80">明确指定布局</a></li>
+<li>语义增强与原稿保护：<a href="usage.zh-CN.html#%E6%8E%88%E6%9D%83%E8%AF%AD%E4%B9%89%E5%A2%9E%E5%BC%BA">授权语义增强</a></li>
+<li>缺图、字体或书目错误：<a href="usage.zh-CN.html#%E5%BC%82%E5%B8%B8%E5%A4%84%E7%90%86">异常诊断</a></li>
+<li>十种正式出版形式：<a href="../../samples/README.md">样张库</a></li>
+</ul>
+<h2 id="支持范围">支持范围</h2>
+<p>引擎已在 Windows 11 上验证。Pandoc 3.8、3.9.0.2、Typst 0.14.2 与 Poppler 25.02.0 已验证。十种布局样稿和当前 Skill 的19项测试均有独立记录。</p>
+<p>Codex CLI 0.177.4 完成项目级 Skill 发现、明确触发及真实 PDF 转换验证。Claude Code 未在本轮实测，Gemini CLI 的模型调用受认证阻塞，WorkBuddy 的调用步骤未完成。三者按官方目录规范提供安装方法，但兼容性仍待各宿主实际运行验收。Linux 与 macOS 未完成发布验证。</p>
+</article>
+</main>
+</body>
+</html>

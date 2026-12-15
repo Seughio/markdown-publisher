@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markdown Publisher · docs/usage.md</title>
+<link rel="icon" href="../identity/favicon.svg">
+<link rel="stylesheet" href="proof.css">
+<link rel="stylesheet" id="light" href="github-markdown-light.css" media="(prefers-color-scheme: light)">
+<link rel="stylesheet" id="dark" href="github-markdown-dark.css" media="(prefers-color-scheme: dark)">
+<script defer src="theme.js"></script>
+</head>
+<body>
+<main>
+<header>
+  <strong>docs/usage.md</strong><span>本地预览</span>
+  <button type="button" title="切换深浅色" aria-label="切换深浅色">
+    <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+      <circle cx="9" cy="9" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M9 2a7 7 0 0 1 0 14Z" fill="currentColor"/>
+    </svg>
+  </button>
+</header>
+<article class="markdown-body">
+<h1 id="使用指南">使用指南</h1>
+<h2 id="普通转换和智能选型">普通转换和智能选型</h2>
+<p>安装 <code>markdown-publisher</code> Skill 并在宿主中打开文稿所在项目。可直接提出自然语言请求：</p>
+<blockquote>
+<p>请把这个 Markdown 整理成适合学生复习的 PDF。</p>
+</blockquote>
+<p>Skill 按任务目的、读者、文稿元数据和结构选择 Profile/Layout，调用确定性引擎完成排版。无可靠选型信号时使用 Academic Notes / Textbook。普通转换只读原稿，不创建中间稿，也不改写内容。</p>
+<p>独立使用 CLI 时可运行：</p>
+<pre lang="powershell"><code>&amp; .\.mdpub\Scripts\mdpub.exe convert <span class="pl-s">&quot;</span><span class="pl-s">C:\docs\input.md</span><span class="pl-s">&quot;</span> --format json
+</code></pre>
+<p>成功时 JSON 包含所选 Profile/Layout、PDF 绝对路径、页数、SHA-256 和质量信息。转换失败返回稳定错误代码。自动选型属于 Skill 的编辑判断，独立 CLI 默认使用 Academic Notes / Textbook。</p>
+<h2 id="明确指定布局">明确指定布局</h2>
+<p>当用户指定出版类型或版式时，显式选择优先：</p>
+<blockquote>
+<p>将 <code>report.md</code> 按 Technical Report / Engineering Review 排版。</p>
+</blockquote>
+<p>对应 CLI：</p>
+<pre lang="powershell"><code>&amp; .\.mdpub\Scripts\mdpub.exe convert <span class="pl-s">&quot;</span><span class="pl-s">C:\docs\report.md</span><span class="pl-s">&quot;</span> --profile technical-report --layout engineering-review --format json
+</code></pre>
+<p>完整名称见<a href="../../samples/README.md">十种布局样张</a>。共享 <code>review</code> 布局名时，需要用文档用途区分 Academic Notes Review 与 Research Paper Review。</p>
+<h2 id="授权语义增强">授权语义增强</h2>
+<p>“出版”“格式化”“做成 PDF”允许选择布局，不自动授权添加出版组件、修改文字或修复论证。</p>
+<p>可明确授权有限增强，例如：</p>
+<blockquote>
+<p>在不改动文字、数据和引用的前提下，把解释“测量误差来源”的现有段落包装为合适的注释组件。保留原稿，验证内容后再交付 PDF。</p>
+</blockquote>
+<p>Skill 会建立同目录 sidecar，展示变更差异，使用 allowlist 与语义保真 verifier 检查标题、表格关系、代码、公式、引用和资源目标，再将 PDF 渲染到候选文件。只有最终 verifier 与候选文件哈希一致时，才替换用户指定的目标 PDF。验证失败时保留原目标。事实、数据、公式、代码及引用修改需要单独明确授权。</p>
+<h2 id="异常处理">异常处理</h2>
+<p>先依据 JSON <code>code</code> 诊断实际失败。输入格式问题修正输入，字体错误按 Profile 检查依赖，资源错误核对相对路径，BibTeX 错误补齐本地引用数据。不要伪造书目字段或将缺失数据推断为事实。</p>
+<pre lang="powershell"><code>&amp; .\.mdpub\Scripts\mdpub.exe doctor --profile research-paper --layout journal --format json
+&amp; .\.mdpub\Scripts\mdpub.exe check <span class="pl-s">&quot;</span><span class="pl-s">C:\docs\output.pdf</span><span class="pl-s">&quot;</span> --format json
+</code></pre>
+<p><code>doctor</code> 检查工具和 Profile 字体。<code>check</code> 检查现有 PDF 的可读文本、字体和链接。编译失败或质量检查失败时，引擎不会覆盖原有目标 PDF。</p>
+</article>
+</main>
+</body>
+</html>

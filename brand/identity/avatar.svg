@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="640" viewBox="0 0 640 640" role="img">
+<title>Markdown Publisher · Avatar</title>
+<desc></desc>
+<defs>
+</defs>
+<rect x="0" y="0" width="640" height="640" fill="#243D48" />
+<g transform="translate(80 168) scale(0.9375)" aria-label="Markdown Publisher">
+<g transform="translate(0 0)" fill="#F8F7F4">
+<path d="M16 83L32 78L24 291C117 283 207 290 256 307V325C192 302 93 308 3 312Z"/>
+<path d="M54 49L71 45L66 243C150 246 214 264 256 302V319C196 264 95 266 46 264Z"/>
+<path d="M95 17Q103 16 112 16V196Q210 209 256 298V315Q209 222 94 215Z"/>
+</g>
+<g transform="translate(512 0) scale(-1 1)" fill="#F8F7F4">
+<path d="M16 83L32 78L24 291C117 283 207 290 256 307V325C192 302 93 308 3 312Z"/>
+<path d="M54 49L71 45L66 243C150 246 214 264 256 302V319C196 264 95 266 46 264Z"/>
+<path d="M95 17Q103 16 112 16V196Q210 209 256 298V315Q209 222 94 215Z"/>
+</g>
+<path transform="translate(-51.2 -46) scale(1.2)" d="M166 53H210L260 162L304 53H346V59L340 60Q330 61 330 73V174Q330 186 342 187L346 187V193H287V187L293 186Q304 185 304 174V79L254 194H248L193 76V168Q193 185 205 186L213 187V193H165V187L170 186Q183 185 183 168V77Q183 62 171 60L166 59Z" fill="#F8F7F4"/>
+</g>
+</svg>

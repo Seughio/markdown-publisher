@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512" role="img">
+<title>Markdown Publisher · Site icon</title>
+<desc></desc>
+<defs>
+</defs>
+<rect x="0" y="0" width="512" height="512" fill="#243D48" rx="88"/>
+<g transform="translate(32 118) scale(0.875)" aria-label="Markdown Publisher">
+<path d="M13 33H46V221Q179 209 256 280Q333 209 466 221V33H499L509 266Q365 242 266 323H246Q147 242 3 266Z" fill="#F8F7F4"/>
+<path d="M83 1H170L261 149L337 1H427V28H398V178H426V205H310V178H340V63L266 212H236L163 84V178H185V205H88V178H116V28H83Z" fill="#F8F7F4"/>
+</g>
+</svg>

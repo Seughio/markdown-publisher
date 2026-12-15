@@ -1,0 +1,95 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+        python: ['3.11', '3.12']
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - uses: pandoc/actions/setup@v1
+        with:
+          version: "3.8"
+      - uses: typst-community/setup-typst@v4
+        with:
+          typst-version: 0.14.2
+      - name: Install Poppler on Linux
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+      - name: Install Poppler on Windows
+        if: runner.os == 'Windows'
+        run: choco install poppler --yes --no-progress
+      - name: Provision open fonts for Typst
+        shell: pwsh
+        run: |
+          $fonts = New-Item -ItemType Directory -Force (Join-Path $env:RUNNER_TEMP 'mdpub-fonts')
+          $base = 'https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c'
+          $downloads = @{
+            'Sans/Regular' = 'FAA6C9DF652116DDE789D351359F3D7E5D2285A2B2A1F04A2D7244DF706D5EA9'
+            'Sans/Medium' = '7633F5A016D4DD95E685A69633D818AABC4644C4B08E26BD35B1B30C45ED5DDA'
+            'Sans/Bold' = 'C6CB5A93ABAA9EDC8EE7463B7EBB7F42D618D40E6ED2F7A5371C97B0B64767C0'
+            'Serif/Regular' = 'E8F396DECC1F0963A016A989C3D8852E863D1350996F573860A80767C83A1CD3'
+            'Serif/Medium' = 'E4E9BEB5AAEB951E101AA8F122E2A6801EA9E48AC9F9B6BDFEEF2436B55BC8EE'
+            'Serif/Bold' = '24693D48BDB9152F0A06B02AF625638A1097ABD6DE4010EBBA027F6E82710527'
+          }
+          foreach ($key in $downloads.Keys) {
+            $family, $weight = $key.Split('/')
+            $name = "Noto${family}SC-$weight.otf"
+            $font = Join-Path $fonts.FullName $name
+            Invoke-WebRequest "$base/$family/SubsetOTF/SC/$name" -OutFile $font
+            if ((Get-FileHash $font).Hash -ne $downloads[$key]) { throw "Font digest mismatch for $name" }
+          }
+          "TYPST_FONT_PATHS=$($fonts.FullName)" >> $env:GITHUB_ENV
+          'TYPST_IGNORE_SYSTEM_FONTS=true' >> $env:GITHUB_ENV
+      - name: Install build tools
+        run: python -m pip install --upgrade pip build
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Check brand assets and local documentation links
+        run: |
+          python -m pip install pillow==13.0.0 cmarkgfm==2025.10.22
+          python brand/source/build.py --check
+      - name: Build wheel
+        run: python -m build --outdir dist
+      - name: Stage offline release and install into a detached project
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $PSNativeCommandUseErrorActionPreference = $true
+          $source = (Get-Location).Path
+          $out = Join-Path $env:RUNNER_TEMP 'mdpub-release'
+          $expanded = Join-Path $env:RUNNER_TEMP 'mdpub-expanded'
+          $project = New-Item -ItemType Directory (Join-Path $env:RUNNER_TEMP 'mdpub-project')
+          python -m pip download --only-binary=:all: --no-deps -d dist pypdf==6.21.4
+          python validation/build_release.py --wheel dist/markdown_publishing_engine-0.1.0-py3-none-any.whl --dependency dist/pypdf-6.21.4-py3-none-any.whl --output $out
+          python -m zipfile -e "$out/markdown-publisher-v0.1.0.zip" $expanded
+          $release = "$expanded/markdown-publisher-v0.1.0"
+          Push-Location $project.FullName
+          try {
+            python "$release/install/verify_release.py"
+            python "$release/install/manage_engine.py" install --project-root .
+            python "$release/install/manage_skill.py" install --host codex --scope project --project-root .
+            $mdpub = if ($IsWindows) { '.mdpub/Scripts/mdpub.exe' } else { '.mdpub/bin/mdpub' }
+            python "$source/validation/check_layouts.py" --mdpub $mdpub --samples "$release/samples" --project .
+          } finally {
+            Pop-Location
+          }

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="352" viewBox="0 0 512 352" role="img">
+<title>Markdown Publisher · Small-size mark</title>
+<desc></desc>
+<defs>
+</defs>
+<g transform="translate(0 14) scale(1.0)" aria-label="Markdown Publisher">
+<path d="M13 33H46V221Q179 209 256 280Q333 209 466 221V33H499L509 266Q365 242 266 323H246Q147 242 3 266Z" fill="#527F80"/>
+<path d="M83 1H170L261 149L337 1H427V28H398V178H426V205H310V178H340V63L266 212H236L163 84V178H185V205H88V178H116V28H83Z" fill="#243D48"/>
+</g>
+</svg>

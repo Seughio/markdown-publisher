@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.*-venv/
+.mdpub/
+.mdpub-backups/
+.mdpub*.lock/
+/dist/
+/engine/
+/verification-output/
+/directory-tree.txt
+/Markdown Publisher品牌设计板.png
+/release.json
+/SHA256SUMS.json

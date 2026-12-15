@@ -1,0 +1,219 @@
+{
+  "engine": "Markdown Publisher 0.1.0",
+  "kind": "illustrated-design-notes",
+  "cases": [
+    {
+      "name": "measure",
+      "title": "Measuring the Book",
+      "zh": "书标的比例与留白",
+      "profile": "academic-notes",
+      "layout": "textbook",
+      "pages": 1,
+      "fonts": [
+        "LibertinusSerif-Regular-Identity-H",
+        "NewCMMath-Book-Identity-H",
+        "NotoSansSC-Bold-Identity-H",
+        "NotoSansSC-Regular-Identity-H"
+      ],
+      "license": "MIT for original text and artwork. Embedded subsets retain upstream terms.",
+      "source": "measure.md",
+      "source_sha256": "12873d884299a0f9303a9f91a96444993be7475e71ff3f7e0637f7ed51e53aa4",
+      "figure": "clear-space.png",
+      "figure_sha256": "2c930caa4d5b3880c3334186a22d168b8d92ed0502c41bc9079bf8db4a02b278",
+      "pdf": "measure.pdf",
+      "pdf_sha256": "f01a2920169705ef39da9622f4b9bb94176f3233fe8c91b7ddb946b60212d496"
+    },
+    {
+      "name": "margins",
+      "title": "Reading an Engraving",
+      "zh": "读懂一幅版画",
+      "profile": "academic-notes",
+      "layout": "annotated",
+      "pages": 1,
+      "fonts": [
+        "LibertinusSerif-Regular-Identity-H",
+        "NotoSansSC-Bold-Identity-H",
+        "NotoSansSC-Regular-Identity-H"
+      ],
+      "license": "MIT for original text and artwork. Embedded subsets retain upstream terms.",
+      "source": "margins.md",
+      "source_sha256": "6bf472062922f505297957efef51407d936fd823f05f0fd139e91258f1044e08",
+      "figure": "portico.png",
+      "figure_sha256": "a59d5eae4e3df76fca9a7e7766fddca89d42cb3cbcfa0e44bbb761d289fad206",
+      "pdf": "margins.pdf",
+      "pdf_sha256": "26801d25e23fac29a700f55f6a3113c11206909c7982a3c3fa67eea993bd2771"
+    },
+    {
+      "name": "proofreader",
+      "title": "Proofreading the Mark",
+      "zh": "校样复习与自测",
+      "profile": "academic-notes",
+      "layout": "review",
+      "pages": 1,
+      "fonts": [
+        "NewCMMath-Book-Identity-H",
+        "NotoSansSC-Bold-Identity-H",
+        "NotoSansSC-Regular-Identity-H"
+      ],
+      "license": "MIT for original text and artwork. Embedded subsets retain upstream terms.",
+      "source": "proofreader.md",
+      "source_sha256": "6d93011f27864e01958fa7d9dae4ad8ee9ec2d3d88d2a36fd3674243fde14d0b",
+      "pdf": "proofreader.pdf",
+      "pdf_sha256": "fb465961ce19f2d61b660d1a6fec60c377fe1c2ed63735b5385055731b11641f"
+    },
+    {
+      "name": "colour",
+      "title": "Colour Contrast on Paper",
+      "zh": "纸白底色上的色彩对比",
+      "profile": "technical-report",
+      "layout": "engineering-review",
+      "pages": 1,
+      "fonts": [
+        "DejaVuSansMono",
+        "DejaVuSansMono-Bold",
+        "NotoSansSC-Bold-Identity-H",
+        "NotoSansSC-Medium-Identity-H",
+        "NotoSansSC-Regular-Identity-H"
+      ],
+      "license": "MIT for original text and artwork. Embedded subsets retain upstream terms.",
+      "source": "colour.md",
+      "source_sha256": "0befc818a2208270c55c151532b52f0f798fbd079006f6db01c54902480b6871",
+      "figure": "contrast.png",
+      "figure_sha256": "841e40962d9804b85ee57e28b80d1dd8d4cd24e00d76754019ac0be7af9d1c06",
+      "pdf": "colour.pdf",
+      "pdf_sha256": "f972bb26a953d218e2febdf249d4a373c2fe8752541c5a35af3080f2c85c9da1"
+    },
+    {
+      "name": "line-and-tone",
+      "title": "Line and Tone in a Printed Landscape",
+      "zh": "风景版画中的线条与明暗",
+      "profile": "technical-report",
+      "layout": "technical-publication",
+      "pages": 1,
+      "fonts": [
+        "LibertinusSerif-Bold-Identity-H",
+        "LibertinusSerif-Regular-Identity-H",
+        "NotoSansSC-Bold-Identity-H",
+        "NotoSansSC-Medium-Identity-H",
+        "NotoSansSC-Regular-Identity-H"
+      ],
+      "license": "MIT for original text and artwork. Embedded subsets retain upstream terms.",
+      "source": "line-and-tone.md",
+      "source_sha256": "16d2027e7d8784755cce68aae300245fed3dae5a399ba18c220e0407d6f24cdb",
+      "figure": "far-shore.png",
+      "figure_sha256": "8acb40be0095746226169a985bd10c5c4a39251453173eac64bbf8711e5042da",
+      "pdf": "line-and-tone.pdf",
+      "pdf_sha256": "eae804ee3d949eae1f4cf5bba104489c39b7286c68891efee2913be52561d0f2"
+    },
+    {
+      "name": "the-library",
+      "title": "A Library Made of Lines",
+      "zh": "线条筑成的图书馆",
+      "profile": "editorial-essay",
+      "layout": "literary",
+      "pages": 1,
+      "fonts": [
+        "DejaVuSansMono-Bold",
+        "LibertinusSerif-Regular-Identity-H",
+        "NotoSansSC-Regular-Identity-H",
+        "NotoSerifSC-Bold-Identity-H",
+        "NotoSerifSC-Regular-Identity-H"
+      ],
+      "license": "MIT for original text and artwork. Embedded subsets retain upstream terms.",
+      "source": "the-library.md",
+      "source_sha256": "5d2aa075bd176f12877a15876a004c78c61f1c7f64052ef5d1f253fc826e01e0",
+      "figure": "library.png",
+      "figure_sha256": "e2de530a9ef912952c0e165fb22346de8832a088cbdec2d8e6679512171abfd6",
+      "pdf": "the-library.pdf",
+      "pdf_sha256": "9fdcf4d5a17b74f7d8aface210b164d5d2ecaefabb36be33a8ec02dc387ca29e"
+    },
+    {
+      "name": "covers",
+      "title": "Choosing a Cover for Each Reader",
+      "zh": "为不同读者选择封面",
+      "profile": "consulting-report",
+      "layout": "executive-analysis",
+      "pages": 1,
+      "fonts": [
+        "DejaVuSansMono",
+        "NotoSansSC-Bold-Identity-H",
+        "NotoSansSC-Medium-Identity-H",
+        "NotoSansSC-Regular-Identity-H",
+        "NotoSerifSC-Bold-Identity-H"
+      ],
+      "license": "MIT for original text and artwork. Embedded subsets retain upstream terms.",
+      "source": "covers.md",
+      "source_sha256": "4042e1d407599637c518d9cf3fc633b03b427470a7b3a9b207e5ea5c96d197cf",
+      "figure": "editions.png",
+      "figure_sha256": "912376a52c87b66df128709cc0959d6cbf4790a898f7380a3a39b3436fa2b349",
+      "pdf": "covers.pdf",
+      "pdf_sha256": "29979d3165541d989f8bb3792c7b7f034b54f5977de54fef0f2f4954e1dad3f6"
+    },
+    {
+      "name": "field-guide",
+      "title": "Inspect the Layout Registry",
+      "zh": "检查布局注册表",
+      "profile": "developer-docs",
+      "layout": "field-guide",
+      "pages": 1,
+      "fonts": [
+        "JetBrainsMono-Medium",
+        "JetBrainsMono-Regular",
+        "JetBrainsMono-SemiBold",
+        "NotoSansSC-Bold-Identity-H",
+        "NotoSansSC-Regular-Identity-H"
+      ],
+      "license": "MIT for original text and artwork. Embedded subsets retain upstream terms.",
+      "source": "field-guide.md",
+      "source_sha256": "e37d1e03fef8556279417afc7af8e2fec7ea2a5b41af0c93affddf6bdf2cd162",
+      "pdf": "field-guide.pdf",
+      "pdf_sha256": "f12651fe8d9dea908c85de75acd05b14ad330a37d3d147a29c8adee89082d2c0"
+    },
+    {
+      "name": "reduction",
+      "title": "Image Reduction and the Survival of Fine Detail in a Printed Landscape",
+      "zh": "图像缩小后，风景版画的细节保留了多少",
+      "profile": "research-paper",
+      "layout": "journal",
+      "pages": 1,
+      "fonts": [
+        "LibertinusMath-Regular-Identity-H",
+        "LibertinusSerif-Bold-Identity-H",
+        "LibertinusSerif-Italic-Identity-H",
+        "LibertinusSerif-Regular-Identity-H",
+        "NotoSansSC-Bold-Identity-H",
+        "NotoSansSC-Medium-Identity-H",
+        "NotoSansSC-Regular-Identity-H"
+      ],
+      "license": "MIT for original text and artwork. Embedded subsets retain upstream terms.",
+      "source": "reduction.md",
+      "source_sha256": "05c8c89d07793bd1d30ca52826324447ab429cc2c96c51e10a90be6455e7dee6",
+      "figure": "far-shore.png",
+      "figure_sha256": "8acb40be0095746226169a985bd10c5c4a39251453173eac64bbf8711e5042da",
+      "pdf": "reduction.pdf",
+      "pdf_sha256": "34a1bd8bea11be0c5c7aa6a5109a6d89fea7b408f1589c5a9206e698d649da9c"
+    },
+    {
+      "name": "variants",
+      "title": "The Open Book at Three Scales",
+      "zh": "三种尺度的书标",
+      "profile": "research-paper",
+      "layout": "review",
+      "pages": 1,
+      "fonts": [
+        "LibertinusSerif-Bold-Identity-H",
+        "LibertinusSerif-Regular-Identity-H",
+        "NotoSansSC-Bold-Identity-H",
+        "NotoSansSC-Medium-Identity-H",
+        "NotoSansSC-Regular-Identity-H"
+      ],
+      "license": "MIT for original text and artwork. Embedded subsets retain upstream terms.",
+      "source": "variants.md",
+      "source_sha256": "6753bac75e79ac96f42bbb07ff458e21b6153d12100e6cc871f4213b14f737e3",
+      "figure": "variants.png",
+      "figure_sha256": "aee9d211e47fa5a2897662399c67c465455821e7c3700b5cc798d6b94eb7924a",
+      "pdf": "variants.pdf",
+      "pdf_sha256": "a25cac4963bdcea2192564cb22dbe82caf4319840aa71bab1d9fb793a9f4882d"
+    }
+  ]
+}

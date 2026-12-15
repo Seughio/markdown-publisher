@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markdown Publisher · docs/brand/layouts.zh-CN.md</title>
+<link rel="icon" href="../identity/favicon.svg">
+<link rel="stylesheet" href="proof.css">
+<link rel="stylesheet" id="light" href="github-markdown-light.css" media="(prefers-color-scheme: light)">
+<link rel="stylesheet" id="dark" href="github-markdown-dark.css" media="(prefers-color-scheme: dark)">
+<script defer src="theme.js"></script>
+</head>
+<body>
+<main>
+<header>
+  <strong>docs/brand/layouts.zh-CN.md</strong><span>本地预览</span>
+  <button type="button" title="切换深浅色" aria-label="切换深浅色">
+    <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+      <circle cx="9" cy="9" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M9 2a7 7 0 0 1 0 14Z" fill="currentColor"/>
+    </svg>
+  </button>
+</header>
+<article class="markdown-body">
+<p><a href="zh-CN.html">首页</a> · <a href="layouts.html">English</a> · <a href="../../samples/README.md">完整样张</a></p>
+<h1 id="十种布局的阅读指南">十种布局的阅读指南</h1>
+<p>先想一想，读者拿到这份文档后要做什么。在宽屏上，左侧的铜红框标出右侧细节在 PDF 首页中的位置。手机上直接展示放大的局部。点击图片可查看整份 PDF，图下可打开源稿。</p>
+<p><a href="#%E5%AD%A6%E6%9C%AF%E7%AC%94%E8%AE%B0">学术笔记</a> · <a href="#%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A">技术报告</a> · <a href="#%E8%AF%84%E8%AE%BA%E6%96%87%E7%AB%A0">评论文章</a> · <a href="#%E5%92%A8%E8%AF%A2%E6%8A%A5%E5%91%8A">咨询报告</a> · <a href="#%E5%BC%80%E5%8F%91%E8%80%85%E6%96%87%E6%A1%A3">开发者文档</a> · <a href="#%E7%A0%94%E7%A9%B6%E8%AE%BA%E6%96%87">研究论文</a></p>
+<p><picture><source media="(max-width: 700px)" srcset="../../docs/brand/details-mobile-zh.png"><img src="../../docs/brand/details-zh.png" width="100%" alt="六份短样稿的排版细节"></picture></p>
+<p><a href="../../docs/brand/press/folio.png">整页比较</a> · <a href="notes.html">十篇设计札记</a></p>
+<h2 id="学术笔记">学术笔记</h2>
+<h3 id="教材讲义">教材讲义</h3>
+<p>从题设读到代入计算，再看末尾的提示。题目给出的参数和求解步骤依次展开，注释则区分了固有频率与共振频率。</p>
+<p><a href="../../samples/academic-textbook.pdf"><picture><source media="(max-width: 700px)" srcset="../../docs/brand/gallery/academic-textbook-mobile.png"><img src="../../docs/brand/gallery/academic-textbook.png" width="100%" alt="学术笔记 · 教材讲义排版细节"></picture></a></p>
+<p><code>--profile academic-notes --layout textbook</code></p>
+<p><a href="../../samples/academic-textbook.pdf">PDF</a> · <a href="../../samples/source/academic-textbook.md">Markdown 源稿</a> · <a href="../../samples/preview/academic-textbook.png">原尺寸预览</a></p>
+<p>同一版式的完整札记 · <a href="../../docs/brand/press/measure.pdf">书标的比例与留白</a> · <a href="../../docs/brand/press/measure.md">原稿</a> · <a href="../../docs/brand/press/pages/measure.png">页面</a></p>
+<h3 id="边注讲义">边注讲义</h3>
+<p>正文连续解释频率比，页边提示读者先确认响应量。需要补充背景、辨析概念，又希望保留正文节奏时，可以选用边注。</p>
+<p><a href="../../samples/academic-annotated.pdf"><picture><source media="(max-width: 700px)" srcset="../../docs/brand/gallery/academic-annotated-mobile.png"><img src="../../docs/brand/gallery/academic-annotated.png" width="100%" alt="学术笔记 · 边注讲义排版细节"></picture></a></p>
+<p><code>--profile academic-notes --layout annotated</code></p>
+<p><a href="../../samples/academic-annotated.pdf">PDF</a> · <a href="../../samples/source/academic-annotated.md">Markdown 源稿</a> · <a href="../../samples/preview/academic-annotated.png">原尺寸预览</a></p>
+<p>同一版式的完整札记 · <a href="../../docs/brand/press/margins.pdf">读懂一幅版画</a> · <a href="../../docs/brand/press/margins.md">原稿</a> · <a href="../../docs/brand/press/pages/margins.png">页面</a></p>
+<h3 id="复习提要">复习提要</h3>
+<p>先用两条提示回忆输出量和参考点，再到下方的练习区核对答案。相邻的提示便于扫读，答案与提示分开。</p>
+<p><a href="../../samples/academic-review.pdf"><picture><source media="(max-width: 700px)" srcset="../../docs/brand/gallery/academic-review-mobile.png"><img src="../../docs/brand/gallery/academic-review.png" width="100%" alt="学术笔记 · 复习提要排版细节"></picture></a></p>
+<p><code>--profile academic-notes --layout review</code></p>
+<p><a href="../../samples/academic-review.pdf">PDF</a> · <a href="../../samples/source/academic-review.md">Markdown 源稿</a> · <a href="../../samples/preview/academic-review.png">原尺寸预览</a></p>
+<p>同一版式的完整札记 · <a href="../../docs/brand/press/proofreader.pdf">校样复习与自测</a> · <a href="../../docs/brand/press/proofreader.md">原稿</a> · <a href="../../docs/brand/press/pages/proofreader.png">页面</a></p>
+<p><a href="#%E5%8D%81%E7%A7%8D%E5%B8%83%E5%B1%80%E7%9A%84%E9%98%85%E8%AF%BB%E6%8C%87%E5%8D%97">返回目录</a></p>
+<h2 id="技术报告">技术报告</h2>
+<h3 id="工程审查">工程审查</h3>
+<p>先确认流量条件，再横向比较两种温度下的结果，最后检查哪些结论仍需验证。这份虚构的台架试验将条件、分析和适用边界分段标明。</p>
+<p><a href="../../samples/technical-engineering-review.pdf"><picture><source media="(max-width: 700px)" srcset="../../docs/brand/gallery/technical-engineering-review-mobile.png"><img src="../../docs/brand/gallery/technical-engineering-review.png" width="100%" alt="技术报告 · 工程审查排版细节"></picture></a></p>
+<p><code>--profile technical-report --layout engineering-review</code></p>
+<p><a href="../../samples/technical-engineering-review.pdf">PDF</a> · <a href="../../samples/source/technical-engineering-review.md">Markdown 源稿</a> · <a href="../../samples/preview/technical-engineering-review.png">原尺寸预览</a></p>
+<p>同一版式的完整札记 · <a href="../../docs/brand/press/colour.pdf">纸白底色上的色彩对比</a> · <a href="../../docs/brand/press/colour.md">原稿</a> · <a href="../../docs/brand/press/pages/colour.png">页面</a></p>
+<h3 id="技术出版">技术出版</h3>
+<p>设施侧和设备侧分别占一栏，读者可对照两个回路的输入条件。接下来的通栏段落说明二者如何交换热量，适合局部并列、随后合并论述的技术说明。</p>
+<p><a href="../../samples/technical-publication.pdf"><picture><source media="(max-width: 700px)" srcset="../../docs/brand/gallery/technical-publication-mobile.png"><img src="../../docs/brand/gallery/technical-publication.png" width="100%" alt="技术报告 · 技术出版排版细节"></picture></a></p>
+<p><code>--profile technical-report --layout technical-publication</code></p>
+<p><a href="../../samples/technical-publication.pdf">PDF</a> · <a href="../../samples/source/technical-publication.md">Markdown 源稿</a> · <a href="../../samples/preview/technical-publication.png">原尺寸预览</a></p>
+<p>同一版式的完整札记 · <a href="../../docs/brand/press/line-and-tone.pdf">风景版画中的线条与明暗</a> · <a href="../../docs/brand/press/line-and-tone.md">原稿</a> · <a href="../../docs/brand/press/pages/line-and-tone.png">页面</a></p>
+<p><a href="#%E5%8D%81%E7%A7%8D%E5%B8%83%E5%B1%80%E7%9A%84%E9%98%85%E8%AF%BB%E6%8C%87%E5%8D%97">返回目录</a></p>
+<h2 id="评论文章">评论文章</h2>
+<h3 id="文学论述">文学论述</h3>
+<p>这篇短文从页边注说起，经一段引文回到论述。引文靠缩进与间距形成停顿，前后段落仍可连贯阅读。</p>
+<p><a href="../../samples/editorial-essay.pdf"><picture><source media="(max-width: 700px)" srcset="../../docs/brand/gallery/editorial-essay-mobile.png"><img src="../../docs/brand/gallery/editorial-essay.png" width="100%" alt="评论文章 · 文学论述排版细节"></picture></a></p>
+<p><code>--profile editorial-essay --layout literary</code></p>
+<p><a href="../../samples/editorial-essay.pdf">PDF</a> · <a href="../../samples/source/editorial-essay.md">Markdown 源稿</a> · <a href="../../samples/preview/editorial-essay.png">原尺寸预览</a></p>
+<p>同一版式的完整札记 · <a href="../../docs/brand/press/the-library.pdf">线条筑成的图书馆</a> · <a href="../../docs/brand/press/the-library.md">原稿</a> · <a href="../../docs/brand/press/pages/the-library.png">页面</a></p>
+<p><a href="#%E5%8D%81%E7%A7%8D%E5%B8%83%E5%B1%80%E7%9A%84%E9%98%85%E8%AF%BB%E6%8C%87%E5%8D%97">返回目录</a></p>
+<h2 id="咨询报告">咨询报告</h2>
+<h3 id="决策分析">决策分析</h3>
+<p>这份虚构的零售简报先列出经营观察，再集中呈现需求指数、考察周期等指标，最后给出扩张条件。读者可以从建议回看支撑判断的数字。</p>
+<p><a href="../../samples/consulting-report.pdf"><picture><source media="(max-width: 700px)" srcset="../../docs/brand/gallery/consulting-report-mobile.png"><img src="../../docs/brand/gallery/consulting-report.png" width="100%" alt="咨询报告 · 决策分析排版细节"></picture></a></p>
+<p><code>--profile consulting-report --layout executive-analysis</code></p>
+<p><a href="../../samples/consulting-report.pdf">PDF</a> · <a href="../../samples/source/consulting-report.md">Markdown 源稿</a> · <a href="../../samples/preview/consulting-report.png">原尺寸预览</a></p>
+<p>同一版式的完整札记 · <a href="../../docs/brand/press/covers.pdf">为不同读者选择封面</a> · <a href="../../docs/brand/press/covers.md">原稿</a> · <a href="../../docs/brand/press/pages/covers.png">页面</a></p>
+<p><a href="#%E5%8D%81%E7%A7%8D%E5%B8%83%E5%B1%80%E7%9A%84%E9%98%85%E8%AF%BB%E6%8C%87%E5%8D%97">返回目录</a></p>
+<h2 id="开发者文档">开发者文档</h2>
+<h3 id="实用指南">实用指南</h3>
+<p>命令、示意输出和环境提示各有明确标识，读者可以区分需要执行的内容与返回结果。样张对返回值做了简写，完整 JSON 以命令的实际输出为准。</p>
+<p><a href="../../samples/developer-docs.pdf"><picture><source media="(max-width: 700px)" srcset="../../docs/brand/gallery/developer-docs-mobile.png"><img src="../../docs/brand/gallery/developer-docs.png" width="100%" alt="开发者文档 · 实用指南排版细节"></picture></a></p>
+<p><code>--profile developer-docs --layout field-guide</code></p>
+<p><a href="../../samples/developer-docs.pdf">PDF</a> · <a href="../../samples/source/developer-docs.md">Markdown 源稿</a> · <a href="../../samples/preview/developer-docs.png">原尺寸预览</a></p>
+<p>同一版式的完整札记 · <a href="../../docs/brand/press/field-guide.pdf">检查布局注册表</a> · <a href="../../docs/brand/press/field-guide.md">原稿</a> · <a href="../../docs/brand/press/pages/field-guide.png">页面</a></p>
+<p><a href="#%E5%8D%81%E7%A7%8D%E5%B8%83%E5%B1%80%E7%9A%84%E9%98%85%E8%AF%BB%E6%8C%87%E5%8D%97">返回目录</a></p>
+<h2 id="研究论文">研究论文</h2>
+<h3 id="期刊论文">期刊论文</h3>
+<p>阻抗定义带有独立公式编号。下方表格按参数、数值和单位对齐，便于逐行核查。首页的快速开始和排版对照都使用这份稿件。</p>
+<p><a href="../../samples/research-journal.pdf"><picture><source media="(max-width: 700px)" srcset="../../docs/brand/gallery/research-journal-mobile.png"><img src="../../docs/brand/gallery/research-journal.png" width="100%" alt="研究论文 · 期刊论文排版细节"></picture></a></p>
+<p><code>--profile research-paper --layout journal</code></p>
+<p><a href="../../samples/research-journal.pdf">PDF</a> · <a href="../../samples/source/research-journal.md">Markdown 源稿</a> · <a href="../../samples/preview/research-journal.png">原尺寸预览</a></p>
+<p>同一版式的完整札记 · <a href="../../docs/brand/press/reduction.pdf">图像缩小后，风景版画的细节保留了多少</a> · <a href="../../docs/brand/press/reduction.md">原稿</a> · <a href="../../docs/brand/press/pages/reduction.png">页面</a></p>
+<h3 id="文献综述">文献综述</h3>
+<p>术语解释之后，比较表将两项假设研究的方法、主要发现和局限逐行对齐。结尾的综合判断交代了比较结果成立的条件。</p>
+<p><a href="../../samples/research-review.pdf"><picture><source media="(max-width: 700px)" srcset="../../docs/brand/gallery/research-review-mobile.png"><img src="../../docs/brand/gallery/research-review.png" width="100%" alt="研究论文 · 文献综述排版细节"></picture></a></p>
+<p><code>--profile research-paper --layout review</code></p>
+<p><a href="../../samples/research-review.pdf">PDF</a> · <a href="../../samples/source/research-review.md">Markdown 源稿</a> · <a href="../../samples/preview/research-review.png">原尺寸预览</a></p>
+<p>同一版式的完整札记 · <a href="../../docs/brand/press/variants.pdf">三种尺度的书标</a> · <a href="../../docs/brand/press/variants.md">原稿</a> · <a href="../../docs/brand/press/pages/variants.png">页面</a></p>
+<p><a href="#%E5%8D%81%E7%A7%8D%E5%B8%83%E5%B1%80%E7%9A%84%E9%98%85%E8%AF%BB%E6%8C%87%E5%8D%97">返回目录</a></p>
+<hr />
+<p><a href="../../samples/ATTRIBUTION.md">样稿归属与字体</a> · <a href="../../samples/samples.json">文件校验值</a> · <a href="notes.html">插图与排版说明</a></p>
+</article>
+</main>
+</body>
+</html>
