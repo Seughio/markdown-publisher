@@ -24,12 +24,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python }}
-      - uses: pandoc/actions/setup@v1
-        with:
-          version: "3.8"
       - name: Install unzip for Pandoc setup on Windows
         if: runner.os == 'Windows'
         run: choco install unzip --yes --no-progress
+      - name: Verify unzip is on the bash PATH
+        if: runner.os == 'Windows'
+        shell: bash
+        run: command -v unzip
+      - uses: pandoc/actions/setup@v1
+        with:
+          version: "3.8"
       - uses: typst-community/setup-typst@v4
         with:
           typst-version: 0.14.2
@@ -67,10 +71,6 @@ jobs:
         run: python -m pip install --upgrade pip build
       - name: Run tests
         run: python -m unittest discover -s tests -v
-      - name: Check brand assets and local documentation links
-        run: python -m pip install -r brand/source/requirements.txt
-      - name: Verify brand assets and local documentation links
-        run: python brand/source/build.py --check
       - name: Build wheel
         run: python -m build --outdir dist
       - name: Stage offline release and install into a detached project
@@ -96,3 +96,18 @@ jobs:
           } finally {
             Pop-Location
           }
+
+  brand-assets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install locked brand build dependencies
+        run: python -m pip install -r brand/source/requirements.txt
+      - name: Verify brand assets and local documentation links
+        run: python brand/source/build.py --check

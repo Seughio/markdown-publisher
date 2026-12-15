@@ -30,7 +30,7 @@ Copyright © 2026 The Markdown Publisher maintainer. Original lettering, drawing
 | 07、08 | 封面尺寸取自实际设计稿。命令输出从 `mdpub profiles --format json` 提取，并用稿内的 PowerShell 命令复核。 |
 | 09 | 在 2400 × 750 的原创[风景](../docs/brand/press/far-shore.png)上按六种正方形块宽求均值。灰度采用存储的 RGB 码值，色彩对比度采用线性化通道。计算见 [readings](source/studies.py)。 |
 
-**复现条件。** 设计札记使用 Pandoc 3.9.0.2、Typst 0.14.2 和项目持续集成固定的六份静态 Noto SC 字体，禁用系统字体。原有短样稿保留各自发布时的字节。本次十份都能复现其公开 PDF 哈希，其中六份使用本地字体环境，另四份使用固定字体环境。统一切换到固定字体后，十份重建值与[项目验证记录](../validation/r1-layout-results.json)相符，其中六份与公开 PDF 的字节有差异。图版始终使用公开清单指定的 PDF。光栅化采用 Poppler `pdftoppm` 26.11.0、216 dpi，整页与细节等比缩放。
+**复现条件。** 设计札记使用 Pandoc 3.9.0.2、Typst 0.14.2 和项目持续集成固定的六份静态 Noto SC 字体，禁用系统字体。原有短样稿保留各自发布时的字节。本次十份都能复现其公开 PDF 哈希，其中六份使用本地字体环境，另四份使用固定字体环境。统一切换到固定字体后，十份重建值与[最终布局验证记录](../validation/final-layout-results.json)相符，其中六份与公开 PDF 的字节有差异。图版始终使用公开清单指定的 PDF。光栅化采用 Poppler `pdftoppm` 26.11.0、216 dpi，整页与细节等比缩放。
 
 ## Fonts
 
