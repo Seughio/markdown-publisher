@@ -16,7 +16,7 @@ jobs:
         os: [windows-latest, ubuntu-latest]
         python: ['3.11', '3.12']
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,6 +27,9 @@ jobs:
       - uses: pandoc/actions/setup@v1
         with:
           version: "3.8"
+      - name: Install unzip for Pandoc setup on Windows
+        if: runner.os == 'Windows'
+        run: choco install unzip --yes --no-progress
       - uses: typst-community/setup-typst@v4
         with:
           typst-version: 0.14.2
@@ -65,9 +68,9 @@ jobs:
       - name: Run tests
         run: python -m unittest discover -s tests -v
       - name: Check brand assets and local documentation links
-        run: |
-          python -m pip install pillow==13.0.0 cmarkgfm==2025.10.22
-          python brand/source/build.py --check
+        run: python -m pip install -r brand/source/requirements.txt
+      - name: Verify brand assets and local documentation links
+        run: python brand/source/build.py --check
       - name: Build wheel
         run: python -m build --outdir dist
       - name: Stage offline release and install into a detached project
